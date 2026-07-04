@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitter Clone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="layout">
+
+        <div class="sidebar">
+            <div class="sidebar-logo">
+                <div class="sidebar-logo-container">
+                    <a href="#"><img src="resources/Twitter Clone.png" alt="Twitter Logo"></a>
+                </div>
+            </div>
+
+            <ul class="sidebar-menu">
+                <li>
+                    <a class="sidebar-link" href="index.html"><i class="bi bi-house-door-fill"></i> Home</a>
+                </li>
+                <li>
+                    <a class="sidebar-link active" href="explore.html"><i class="bi bi-hash"></i> Explore</a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="#"><i class="bi bi-bell-fill"></i> Notifications</a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="#"><i class="bi bi-envelope-fill"></i> Messages</a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="#"><i class="bi bi-bookmark-fill"></i> Bookmarks</a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="#"><i class="bi bi-person-fill"></i> Profile</a>
+                </li>
+                <li>
+                    <a class="sidebar-link" href="#"><i class="bi bi-three-dots"></i> More</a>
+                </li>
+                <li>
+                    <div class="sidebar-text-button">
+                        <button class="sidebar-tweet-button" type="button">Tweet</button>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="theme-toggle">
+                <button id="theme-toggle-btn">
+                    <i class="bi bi-moon-fill"></i>
+                    <span>Dark Mode</span>
+                </button>
+            </div>
+
+            <div class="sidebar-profile">
+                <img src="resources/socialIcons.jpg" alt="Profile Picture" class="profile-picture">
+                <div class="profile-info">
+                    <span class="profile-name">Babalo</span>
+                    <span class="profile-username">@babalo</span>
+                </div>
+                <i class="bi bi-three-dots"></i>
+            </div>
+        </div>
+
+        <div class="main-content">
+
+            <div class="search-box explore-search">
+                <div class="search-wrapper">
+                    <i class="bi bi-search"></i>
+                    <input type="text" class="search-input" placeholder="Search X">
+                </div>
+            </div>
+
+            <nav class="timeline-nav explore-tabs">
+                <div class="tab-list">
+                    <div class="tab active">
+                        <span class="tab-label">For You</span>
+                        <div class="tab-label-indicator"></div>
+                    </div>
+                    <div class="tab">
+                        <span class="tab-label">Trending</span>
+                    </div>
+                    <div class="tab">
+                        <span class="tab-label">News</span>
+                    </div>
+                    <div class="tab">
+                        <span class="tab-label">Sports</span>
+                    </div>
+                    <div class="tab">
+                        <span class="tab-label">Entertainment</span>
+                    </div>
+                </div>
+            </nav>
+
+            <article class="tweet">
+                <div class="tweet-body">
+                    <span class="trend-category">Trending in South Africa</span>
+                    <h5 class="tweet-name">#Amapiano</h5>
+                    <p class="tweet-handle">42.8K posts</p>
+                </div>
+            </article>
+
+            <article class="tweet">
+                <div class="tweet-body">
+                    <span class="trend-category">Trending in South Africa</span>
+                    <h5 class="tweet-name">#DurbanJuly</h5>
+                    <p class="tweet-handle">179.7K posts</p>
+                </div>
+            </article>
+
+            <article class="tweet">
+                <div class="tweet-body">
+                    <span class="trend-category">Trending in South Africa</span>
+                    <h5 class="tweet-name">#SpotifyWrapped</h5>
+                    <p class="tweet-handle">675.8K posts</p>
+                </div>
+            </article>
+
+            <article class="tweet">
+                <div class="tweet-body">
+                    <span class="trend-category">Trending in South Africa</span>
+                    <h5 class="tweet-name">#Springboks</h5>
+                    <p class="tweet-handle">38.2K posts</p>
+                </div>
+            </article>
+
+            <article class="tweet">
+                <div class="tweet-body">
+                    <span class="trend-category">Trending in South Africa</span>
+                    <h5 class="tweet-name">#PlayboiCarti</h5>
+                    <p class="tweet-handle">66.1K posts</p>
+                </div>
+            </article>
+
+            <article class="tweet">
+                <div class="tweet-body">
+                    <span class="trend-category">Trending in South Africa</span>
+                    <h5 class="tweet-name">#GTA6</h5>
+                    <p class="tweet-handle">899.9K posts</p>
+                </div>
+            </article>
+
+            <h2 class="timeline-heading">News</h2>
+
+            <article class="tweet">
+                <div class="tweet-body">
+                    <span class="trend-category">Technology · Live</span>
+                    <p class="tweet-text">OpenAI releases new AI tools with faster performance and improved coding capabilities.</p>
+                    <span class="tweet-handle">52.4K posts</span>
+                </div>
+            </article>
+
+            <article class="tweet">
+                <div class="tweet-body">
+                    <span class="trend-category">Sports · Trending</span>
+                    <p class="tweet-text">Springboks prepare for a crucial international clash this weekend.</p>
+                    <span class="tweet-handle">18.7K posts</span>
+                </div>
+            </article>
+
+            <article class="tweet">
+                <div class="tweet-body">
+                    <span class="trend-category">Entertainment · Trending</span>
+                    <p class="tweet-text">Playboi Carti teases new music ahead of his upcoming tour.</p>
+                    <span class="tweet-handle">128K posts</span>
+                </div>
+            </article>
+
+            <h2 class="timeline-heading">Suggested Users</h2>
+
+            <div class="user-cell">
+                <img src="https://pbs.twimg.com/profile_images/2059282356976543744/Lw6m7W5-_normal.jpg" alt="Drake" class="user-cell-avatar">
+                <div class="user-cell-info">
+                    <span class="user-cell-name">Drake</span>
+                    <span class="user-cell-handle">@Drake</span>
+                </div>
+                <button class="follow-btn">Follow</button>
+            </div>
+
+            <div class="user-cell">
+                <img src="https://pbs.twimg.com/profile_images/1814293158324262912/KFKWJqyl_normal.jpg" alt="Central Cee" class="user-cell-avatar">
+                <div class="user-cell-info">
+                    <span class="user-cell-name">Central Cee</span>
+                    <span class="user-cell-handle">@CentralCee</span>
+                </div>
+                <button class="follow-btn">Follow</button>
+            </div>
+
+            <div class="user-cell">
+                <img src="https://pbs.twimg.com/profile_images/1892648486413211648/LB_w6LmI_normal.jpg" alt="Playboi Carti" class="user-cell-avatar">
+                <div class="user-cell-info">
+                    <span class="user-cell-name">Playboi Carti</span>
+                    <span class="user-cell-handle">@playboicarti</span>
+                </div>
+                <button class="follow-btn">Follow</button>
+            </div>
+
+        </div>
+
+        <aside class="right-sidebar">
+            <div class="search-box">
+                <div class="search-wrapper">
+                    <i class="bi bi-search"></i>
+                    <input type="text" class="search-input" placeholder="Search">
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h2 class="sidebar-card-title">Subscribe to Premium</h2>
+                <p class="sidebar-card-text">Get rid of ads, see your analytics, boost your replies and unlock 20+ features.</p>
+                <button class="subscribe-btn">Subscribe</button>
+            </div>
+
+            <div class="sidebar-card">
+                <h2 class="sidebar-card-title">What's happening</h2>
+
+                <div class="trend-item">
+                    <span class="trend-category">Trending in South Africa</span>
+                    <span class="trend-name">Thembi Seete</span>
+                    <button class="trend-more-btn" aria-label="More"><i class="bi bi-three-dots"></i></button>
+                </div>
+
+                <div class="trend-item">
+                    <span class="trend-category">Trending in South Africa</span>
+                    <span class="trend-name">TRIXIE X SETTING THE TONE</span>
+                    <button class="trend-more-btn" aria-label="More"><i class="bi bi-three-dots"></i></button>
+                </div>
+
+                <div class="trend-item">
+                    <span class="trend-category">Trending in South Africa</span>
+                    <span class="trend-name">londie</span>
+                    <button class="trend-more-btn" aria-label="More"><i class="bi bi-three-dots"></i></button>
+                </div>
+
+                <a href="#" class="show-more-link">Show more</a>
+            </div>
+
+            <div class="sidebar-card">
+                <h2 class="sidebar-card-title">Who to follow</h2>
+
+                <div class="user-cell">
+                    <img src="https://pbs.twimg.com/profile_images/2073191509831131136/fIZIaZEo_normal.jpg" alt="shanks" class="user-cell-avatar">
+                    <div class="user-cell-info">
+                        <span class="user-cell-name">shanks</span>
+                        <span class="user-cell-handle">@yungv3t</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="user-cell">
+                    <img src="https://pbs.twimg.com/profile_images/2047301964157865984/XQRaw0qt_normal.jpg" alt="Kwazie" class="user-cell-avatar">
+                    <div class="user-cell-info">
+                        <span class="user-cell-name">Kwazie</span>
+                        <span class="user-cell-handle">@__kwazie</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="user-cell">
+                    <img src="https://pbs.twimg.com/profile_images/2041541426572648448/P-PIh189_normal.jpg" alt="Reechmilly" class="user-cell-avatar">
+                    <div class="user-cell-info">
+                        <span class="user-cell-name">Reechmilly <i class="bi bi-patch-check-fill verified-badge"></i></span>
+                        <span class="user-cell-handle">@Reechmilly</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <a href="#" class="show-more-link">Show more</a>
+            </div>
+
+            <footer class="sidebar-footer">
+                <a href="#">Terms</a>
+                <a href="#">Privacy</a>
+                <a href="#">Cookies</a>
+                <a href="#">Ads Info</a>
+                <a href="#">More</a>
+                <span>© 2026 X Corp.</span>
+            </footer>
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
